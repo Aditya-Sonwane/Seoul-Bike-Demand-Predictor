@@ -1,0 +1,51 @@
+{
+  "best_model": "Gradient Boosting",
+  "comparison": {
+    "Linear Regression": {
+      "cv_rmse": 448.79700173051947,
+      "cv_r2": 0.5172689990440092,
+      "params": {}
+    },
+    "Random Forest": {
+      "cv_rmse": 176.63037060113595,
+      "cv_r2": 0.9249382596619385,
+      "params": {
+        "model__max_depth": null,
+        "model__min_samples_leaf": 1,
+        "model__n_estimators": 200
+      }
+    },
+    "Gradient Boosting": {
+      "cv_rmse": 149.5124318648063,
+      "cv_r2": 0.9463249767175475,
+      "params": {
+        "model__learning_rate": 0.05,
+        "model__max_iter": 600,
+        "model__max_leaf_nodes": 31
+      }
+    }
+  },
+  "train": {
+    "mae": 48.76942782842585,
+    "rmse": 77.52454192604789,
+    "r2": 0.985605911648091
+  },
+  "test": {
+    "mae": 83.43725026343525,
+    "rmse": 159.8795078706899,
+    "r2": 0.9348895950475548
+  },
+  "later_in_year": {
+    "mae": 190.39908112571175,
+    "rmse": 264.88398506557354,
+    "r2": 0.8046640439819679
+  },
+  "rows": 8465,
+  "mean_rentals": 729.1569994093326,
+  "demand_quantiles": {
+    "0.25": 214.0,
+    "0.5": 542.0,
+    "0.75": 1084.0,
+    "0.9": 1696.6000000000004
+  }
+}
